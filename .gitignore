@@ -1,0 +1,5 @@
+*.pem
+*.key
+*.rdp
+*cloudtrail*.json
+containment-log.csv
